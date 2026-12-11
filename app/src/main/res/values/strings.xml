@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EvTakip</string>
+    <string name="notification_channel_maintenance">Bakım hatırlatmaları</string>
+    <string name="notification_channel_warranty">Garanti hatırlatmaları</string>
+    <string name="notification_channel_general">Hatırlatmalar</string>
+</resources>
