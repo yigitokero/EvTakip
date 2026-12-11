@@ -256,6 +256,17 @@ fun SettingsScreen(
                 trailing = { Text(viewModel.versionName, style = MaterialTheme.typography.bodyMedium) },
             )
             SettingsRow(
+                title = "Geliştirici",
+                subtitle = "Yiğit Kerem Sezgin",
+                trailing = {
+                    Text(
+                        text = "@yigitokero",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                },
+            )
+            SettingsRow(
                 title = "GitHub",
                 subtitle = "github.com/yigitokero/EvTakip",
                 onClick = {
